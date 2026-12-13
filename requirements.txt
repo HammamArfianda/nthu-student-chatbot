@@ -1,0 +1,9 @@
+requests>=2.31
+beautifulsoup4>=4.12
+pypdf>=4.0
+python-dotenv>=1.0
+chromadb>=0.5
+sentence-transformers>=3.0
+ollama>=0.3
+google-genai>=1.0
+pytest>=8.0
